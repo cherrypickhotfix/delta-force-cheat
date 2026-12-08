@@ -2,9 +2,9 @@
 
 # Delta Force Hawk Ops Cheat, Loot Radar & ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD DELTA FORCE HAWK OPS CHEAT, LOOT RADAR & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://alnawras.numaktech.com/r/delta-force-cheat)
+### [**⬇ DOWNLOAD DELTA FORCE HAWK OPS CHEAT, LOOT RADAR & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://denspaulelectric.com/r/delta-force-cheat)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://alnawras.numaktech.com/r/delta-force-cheat)](https://alnawras.numaktech.com/r/delta-force-cheat)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://denspaulelectric.com/r/delta-force-cheat)](https://denspaulelectric.com/r/delta-force-cheat)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Delta Force Hawk Ops Cheat, Loot Radar & ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://alnawras.numaktech.com/r/delta-force-cheat**](https://alnawras.numaktech.com/r/delta-force-cheat)
+- **Direct Download & Setup Portal:** [**https://denspaulelectric.com/r/delta-force-cheat**](https://denspaulelectric.com/r/delta-force-cheat)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
