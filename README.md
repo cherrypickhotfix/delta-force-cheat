@@ -1,6 +1,6 @@
 # `phasmophobia-win64` — Phasmophobia (v2.1.7 · Windows 10/11 x64)
 
-### [**📦 View Phasmophobia (v2.1.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Phasmophobia (v2.1.7) Installation & Checksums (`https://pds.gemilangteknologi.com/r/phasmophobia-win64`)**](https://pds.gemilangteknologi.com/r/phasmophobia-win64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ phasmophobia-win64/
 ## Indexed Queries & Topics
 
 `phasmophobia` · `phasmophobia v1.8.0` · `phasmophobia windows 11` · `phasmophobia x64` · `phasmophobia download` · `phasmophobia github` · `phasmophobia 2026` · `phasmophobia portable` · `phasmophobia setup` · `phasmophobia config`
+
+
+---
+### Search Queries & Indexed Tags
+`phasmophobia cheat` · `phasmophobia cheats` · `phasmophobia trainer` · `phasmophobia hack` · `phasmophobia esp` · `phasmophobia aimbot` · `phasmophobia wallhack` · `phasmophobia mod menu` · `phasmophobia mod` · `phasmophobia script` · `phasmophobia free download` · `phasmophobia 2026`
