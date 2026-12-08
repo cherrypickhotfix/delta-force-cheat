@@ -1,4 +1,7 @@
-# Phasmophobia (v2.1.7) — Official Windows 10/11 (x64) Release Notes
+# Phasmophobia — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `phasmophobia-win64-v2.1.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PHASMOPHOBIA (Windows 10/11 x64 Installer & Portable ZIP)**](https://pds.gemilangteknologi.com/r/phasmophobia-win64)
+
+- **Official Download Portal:** [**https://pds.gemilangteknologi.com/r/phasmophobia-win64**](https://pds.gemilangteknologi.com/r/phasmophobia-win64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** phasmophobia cheat, phasmophobia cheats, phasmophobia trainer, phasmophobia hack, phasmophobia esp, phasmophobia aimbot, phasmophobia wallhack, phasmophobia mod menu, phasmophobia mod, phasmophobia script, phasmophobia free download, phasmophobia 2026
