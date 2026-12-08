@@ -1,59 +1,24 @@
-# `phasmophobia-win64` — Phasmophobia (v2.1.7 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Phasmophobia (v2.1.7) Installation & Checksums (`https://pds.gemilangteknologi.com/r/phasmophobia-win64`)**](https://pds.gemilangteknologi.com/r/phasmophobia-win64)
+# Delta Force Hawk Ops Cheat, Loot Radar & ESP (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD DELTA FORCE HAWK OPS CHEAT, LOOT RADAR & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://alnawras.numaktech.com/r/delta-force-cheat)
 
-![Phasmophobia](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://alnawras.numaktech.com/r/delta-force-cheat)](https://alnawras.numaktech.com/r/delta-force-cheat)**
 
----
-
-## In-App Configuration View (`v2.1.7`)
-
-![Phasmophobia Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Phasmophobia` v2.1.7)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/phasmophobia_win64.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Delta Force Hawk Ops Cheat, Loot Radar & ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/phasmophobia_win64.json`)
-
-```json
-{
-  "package": "phasmophobia-win64",
-  "target": "Phasmophobia",
-  "version": "v2.1.7",
-  "arch": "x86_64",
-  "salt": "46917b"
-}
-```
-
-## Repository Layout
-
-```text
-phasmophobia-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/phasmophobia_win64.json
-├── src/core_4691.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://alnawras.numaktech.com/r/delta-force-cheat**](https://alnawras.numaktech.com/r/delta-force-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`phasmophobia` · `phasmophobia v1.8.0` · `phasmophobia windows 11` · `phasmophobia x64` · `phasmophobia download` · `phasmophobia github` · `phasmophobia 2026` · `phasmophobia portable` · `phasmophobia setup` · `phasmophobia config`
-
-
----
 ### Search Queries & Indexed Tags
-`phasmophobia cheat` · `phasmophobia cheats` · `phasmophobia trainer` · `phasmophobia hack` · `phasmophobia esp` · `phasmophobia aimbot` · `phasmophobia wallhack` · `phasmophobia mod menu` · `phasmophobia mod` · `phasmophobia script` · `phasmophobia free download` · `phasmophobia 2026`
+`delta force hawk ops cheat, loot radar & esp cheat` · `delta force hawk ops cheat, loot radar & esp cheats` · `delta force hawk ops cheat, loot radar & esp trainer` · `delta force hawk ops cheat, loot radar & esp hack` · `delta force hawk ops cheat, loot radar & esp esp` · `delta force hawk ops cheat, loot radar & esp aimbot` · `delta force hawk ops cheat, loot radar & esp wallhack` · `delta force hawk ops cheat, loot radar & esp mod menu` · `delta force hawk ops cheat, loot radar & esp mod` · `delta force hawk ops cheat, loot radar & esp script` · `delta force hawk ops cheat, loot radar & esp free download` · `delta force hawk ops cheat, loot radar & esp 2026`
